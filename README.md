@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 QuizMaster Pro
 
 A modern full-stack MERN (MongoDB, Express.js, React.js, Node.js) quiz and assessment platform designed for students, educators, and organizations.
@@ -261,3 +262,6 @@ in the Software without restriction...
 ---
 
 ⭐ If you found this project useful, please star the repository.
+=======
+# quizmaster-pro
+>>>>>>> adaaa626195777487b25330af7915c6e53a0e9e5
